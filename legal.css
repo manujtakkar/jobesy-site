@@ -1,0 +1,21 @@
+/* Privacy, terms and refund pages: the app's colours (light + dark), easy to read on a phone. */
+:root { --bg: #f6f5fb; --card: #ffffff; --ink: #17142b; --muted: #6b6787; --line: #e6e3f1; --brand: #6d28d9;
+  --warn-soft: #fef3c7; --warn-ink: #92400e; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0d0b17; --card: #17142a; --ink: #f2f0fb; --muted: #a29dbd; --line: #2a2542;
+    --brand: #a78bfa; --warn-soft: #33270b; --warn-ink: #fbbf24; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #0d0b17; --card: #17142a; --ink: #f2f0fb; --muted: #a29dbd; --line: #2a2542;
+  --brand: #a78bfa; --warn-soft: #33270b; --warn-ink: #fbbf24; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.65; font-size: 16px; -webkit-font-smoothing: antialiased;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 18px 16px 60px; }
+a { color: var(--brand); text-underline-offset: 3px; }
+.back { display: inline-flex; align-items: center; min-height: 40px; font-weight: 700; font-size: 14px; color: var(--muted); text-decoration: none; }
+.back:hover { color: var(--brand); }
+h1 { font-size: 30px; line-height: 1.15; letter-spacing: -.03em; margin: 8px 0 12px; }
+h2 { font-size: 19px; letter-spacing: -.01em; margin: 30px 0 8px; }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+.draft { background: var(--warn-soft); color: var(--warn-ink); padding: 12px 14px; border-radius: 14px; font-size: 14px; margin: 0 0 6px; }
